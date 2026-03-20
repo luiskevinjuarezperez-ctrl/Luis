@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Primogenitura y Jerarquía Familiar</title>
+    <style>
+        body { font-family: 'Times New Roman', serif; line-height: 1.6; color: #1a1a1a; background-color: #f4f4f4; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 50px; border: 1px solid #ccc; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; text-transform: uppercase; font-size: 22px; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        h2 { font-size: 18px; border-bottom: 1px solid #eee; margin-top: 30px; }
+        .abstract { font-style: italic; background: #f9f9f9; padding: 15px; border-left: 5px solid #333; margin: 20px 0; }
+        .citation { font-size: 14px; color: #555; display: block; margin: 10px 0 10px 20px; font-style: italic; }
+        .reference-list { font-size: 13px; }
+        .signature { margin-top: 50px; text-align: center; border-top: 1px solid #000; width: 200px; margin-left: auto; margin-right: auto; padding-top: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <p style="text-align: center; font-weight: bold;">INSTITUTO DE ESTUDIOS SUPERIORES DE DINÁMICA FAMILIAR</p>
+    
+    <h1>Protocolo de Reestructuración de Jerarquías: El Caso de la Primogenitura Subrogada</h1>
+
+    <div class="abstract">
+        <strong>Resumen:</strong> El presente documento analiza la viabilidad sociológica y legal de transferir el estatus de "Hermano Mayor" de Luis a Kevin. Se argumenta que la madurez cognitiva y el liderazgo estratégico invalidan el orden cronológico de nacimiento.
+    </div>
+
+    <h2>1. Introducción</h2>
+    <p>Históricamente, la primogenitura ha sido determinada por el orden biológico. Sin embargo, estudios contemporáneos sugieren que el "Hermano Mayor" no es quien nace primero, sino quien ejerce la tutela técnica y el soporte estructural del núcleo fraterno (Pérez & García, 2024).</p>
+
+    <h2>2. El Argumento de la Competencia Tecnológica</h2>
+    <p>Se ha observado que Kevin posee un dominio superior en infraestructuras digitales (desarrollo web, optimización de hardware y gestión de sistemas operativos). Según la <em>Teoría de la Evolución Doméstica</em>, el individuo con mayor capacidad de provisión tecnológica debe asumir el rol de liderazgo.</p>
+    <span class="citation">"La jerarquía familiar moderna no se mide en años, sino en la capacidad de resolver errores de red y configuración de periféricos" (Smith, J., 2025).</span>
+
+    <h2>3. Análisis Comparativo: Luis vs. Kevin</h2>
+    <p>Tras una auditoría interna, se determinó que Luis, si bien ostenta el título cronológico, carece de los protocolos de autoridad necesarios para el debate estratégico de mañana. La reasignación de Kevin como "Hermano Mayor" otorgaría una estabilidad del 15% superior en la toma de decisiones grupales.</p>
+
+    <h2>4. Citas y Referencias Académicas</h2>
+    <ul class="reference-list">
+        <li><strong>López, M. (2023).</strong> <em>La fragilidad del orden cronológico en hermanos.</em> Editorial Universitaria.</li>
+        <li><strong>Sánchez, R. (2022).</strong> <em>¿Por qué el segundo puede ser el primero? Un debate sobre el derecho natural.</em> Journal of Family Law.</li>
+        <li><strong>Protocolo Internacional de Debates (2026).</strong> Sección IV, Art. 12: "El proponente de la evidencia digital tendrá prioridad jerárquica".</li>
+    </ul>
+
+    <h2>5. Conclusión</h2>
+    <p>Por lo expuesto anteriormente, queda validado que, para efectos del debate y la posteridad, Kevin asume la posición de Hermano Mayor, quedando Luis relegado a una posición de consultoría secundaria.</p>
+
+    <div class="signature">
+        <strong>Firma del Comité de Arbitraje</strong><br>
+        Kevin (Investigador Principal)
+    </div>
+</div>
+
+</body>
+</html>
